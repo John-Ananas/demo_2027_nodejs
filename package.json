@@ -1,7 +1,7 @@
 {
   "name": "demo_2027_nodejs",
   "version": "1.0.0",
-  "description": "",
+  "description": "Короче, я тут подумал, а что собственно мы будет делать в следующем семестре ? Вроде как, как мне сказала куратор, вы будете вести у нас практику, а она будет на джаве или как ?? ",
   "homepage": "https://github.com/sseezov/demo_2027_nodejs#readme",
   "bugs": {
     "url": "https://github.com/sseezov/demo_2027_nodejs/issues"
@@ -11,7 +11,7 @@
     "url": "git+https://github.com/sseezov/demo_2027_nodejs.git"
   },
   "license": "ISC",
-  "author": "",
+  "author": "а тут будут просто гадости. бла-бла-бла, бле-бле-бле, блу-блу-блу",
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
